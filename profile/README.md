@@ -8,31 +8,36 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-early%20alpha-c2410c" alt="Status: early alpha">
-  <img src="https://img.shields.io/badge/firmware-Apache%202.0-1d4ed8" alt="Firmware: Apache 2.0">
-  <img src="https://img.shields.io/badge/hardware-CERN--OHL--S%20v2-c2820d" alt="Hardware: CERN-OHL-S v2">
-  <img src="https://img.shields.io/badge/content-CC%20BY--SA%204.0-15803d" alt="Content: CC BY-SA 4.0">
+  <img src="https://img.shields.io/badge/license-MIT-1d4ed8" alt="License: MIT">
 </p>
 
 ---
 
-OpenHush is an open-source storyteller for children. A small device — **Hush** —
-plays audio stories when a tagged card — a **Whisper** — is placed on top of
-it. No screen. No cloud. No tracking.
+OpenHush is an open-source storyteller intended for home and family use. A
+small device — **Hush** — plays audio when a tagged card — a **Whisper** —
+is placed on top of it. No screen, no third-party tracking, no vendor
+lock-in.
 
-It draws inspiration from products like Toniebox and Toto, but everything
-here is open: the hardware, the firmware, the card format, and the tooling.
+It belongs to the family of card-and-figurine audio players, but everything
+here is open: the firmware, the card format, and the companion tooling.
 
 ## Why
 
-- **Privacy by design.** No accounts, no telemetry, no cloud. What happens
-  in the room stays in the room.
-- **Open everything.** Hardware schematics, firmware, the Whispers
-  specification, and the companion tooling are all under permissive open
-  licenses.
-- **Made to last.** Repairable, hackable, no vendor lock-in. Cards you make
-  today should still work in ten years.
-- **Responsible by default.** Children are the audience. We pay attention to
-  content suitability, cultural representation, and accessibility.
+- **Privacy by design.** No accounts on third-party services, no telemetry
+  phoned home, and the backend is self-hostable. Your audio never has to
+  leave a server you control.
+- **Open everything.** Firmware, the Whispers specification, and the
+  companion tooling are released under a permissive open-source license
+  (MIT).
+- **Made to last.** Repairable, hackable, no vendor lock-in. The Whisper
+  format is designed with backward compatibility in mind so the cards you
+  make today keep working as the project evolves.
+- **Responsible by default.** OpenHush is intended for home use by families.
+  Until the device passes the certifications required for a consumer toy
+  (CE EN 71 / EN 62115, FCC, etc.) it should be treated as a developer kit,
+  not a certified children's product. We do, however, pay attention to
+  content suitability, cultural representation, and accessibility from day
+  one.
 
 ## Status
 
@@ -42,10 +47,12 @@ expect to keep up.
 
 ## Hardware
 
-The current target is the Raspberry Pi family — likely a Pi Zero 2 W class
-board. ESP32 is on the table as a possible secondary target later. Neither
-choice is final; see [`hush-hardware`](https://github.com/OpenHush/hush-hardware)
-for the live state.
+The current target is the **Seeed Studio XIAO ESP32-S3** (8 MB PSRAM),
+paired with a MAX98357A I2S amplifier, an MFRC522 RFID reader for the
+Whisper cards, a microSD slot for local audio, a rotary encoder + two
+tactile buttons, an RGB status LED and a 3.7 V Li-Po battery charged over
+USB-C. The canonical pin map and bill of materials live in
+[`hush-device`](https://github.com/open-hush/hush-device).
 
 ## Repositories
 
@@ -81,7 +88,8 @@ All Hush repositories are released under the [MIT License](https://opensource.or
 
 🛠️  Build something — pick an issue labelled `good first issue`.
 📖  Improve the docs — typos and clarifications are always welcome.
-🎙️  Propose a story — open a story request in `whispers-spec`.
+🎙️  Propose a story — open a story request in any repo using the
+    "Story request" issue template defined here in `.github`.
 🐛  Found a bug — open an issue in the repository it belongs to.
 🔒  Found a vulnerability — see [SECURITY.md](../SECURITY.md).
 

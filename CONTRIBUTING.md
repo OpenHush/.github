@@ -16,14 +16,20 @@ welcome at any of them.
 Each repository has its own focus and (usually) its own `CONTRIBUTING.md`
 with build instructions:
 
-- [`hush-firmware`](https://github.com/OpenHush/hush-firmware) — device firmware
-- [`hush-hardware`](https://github.com/OpenHush/hush-hardware) — schematics and PCB
-- [`whispers-spec`](https://github.com/OpenHush/whispers-spec) — card format
-- [`hush-companion`](https://github.com/OpenHush/hush-companion) — companion app
-- [`docs`](https://github.com/OpenHush/docs) — project-wide docs
+- [`hush-protocol`](https://github.com/open-hush/hush-protocol) — OpenAPI
+  3.1 spec (source of truth for every API consumer) and the Whispers card
+  format.
+- [`hush-device`](https://github.com/open-hush/hush-device) — firmware
+  (Rust `no_std`, embassy) for the XIAO ESP32-S3.
+- [`hush-backend`](https://github.com/open-hush/hush-backend) — backend API
+  (Rust + axum) and the management dashboard (Next.js + TypeScript).
+- [`hush-app`](https://github.com/open-hush/hush-app) — mobile app
+  (Expo / React Native + TypeScript).
+- [`.github`](https://github.com/open-hush/.github) — org-wide metadata,
+  issue / PR templates, and these policy documents.
 
 If you're not sure where something belongs, open an issue in
-[`docs`](https://github.com/OpenHush/docs) and we'll help triage.
+[`.github`](https://github.com/open-hush/.github) and we'll help triage.
 
 ## Reporting issues
 
@@ -63,16 +69,20 @@ through additional review:
   CC BY-SA 4.0 for everything you submit, including voices, music, and
   sound effects.
 
-See `whispers-spec` for the full content guidelines.
+See [`hush-protocol`](https://github.com/open-hush/hush-protocol) for the
+full Whispers content guidelines.
 
 ## Licensing of contributions
 
-By submitting a contribution, you agree to license it under the project's
-license for that layer:
+By submitting a contribution, you agree to license it under the
+[MIT License](LICENSE), the same license under which every OpenHush
+repository is published. This applies uniformly to code, documentation, and
+any other material you contribute through a pull request.
 
-- Software contributions → Apache License 2.0
-- Hardware contributions → CERN-OHL-S v2
-- Documentation and content → CC BY-SA 4.0
+Audio content distributed through the Whispers library is handled
+separately: by submitting a story you also agree to release that audio
+under **CC BY-SA 4.0**. The exact requirements are listed in the
+"Story request" issue template.
 
 ## Security
 
@@ -81,4 +91,4 @@ Please don't report security issues in public. See [SECURITY.md](SECURITY.md).
 ## Contact
 
 For anything that doesn't fit an issue, see [GOVERNANCE.md](GOVERNANCE.md)
-or reach out at `TODO: add contact`.
+or reach the maintainers privately at **maintainers@open-hush.com**.

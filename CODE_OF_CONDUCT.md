@@ -15,9 +15,8 @@ individual is officially representing the project in public spaces.
 
 ## Reporting
 
-To report a concern, contact the maintainers privately at:
-
-`TODO: add contact`
+To report a concern, contact the maintainers privately at
+**conduct@open-hush.com**.
 
 All reports will be reviewed and investigated promptly and fairly. The
 identity of the reporter will be kept confidential to the extent possible.

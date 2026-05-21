@@ -53,15 +53,31 @@ document will be updated.
 
 ## Trademark and naming
 
-"OpenHush", "Hush" (when referring to the device) and "Whisper" (when
-referring to the card format) are project identifiers. They may be used to
-refer to the project, to compatible implementations, and in good-faith
-discussion. They may **not** be used in a way that suggests endorsement of a
-fork or a derivative product without explicit permission from the
-maintainers.
+"OpenHush" and the OpenHush logo are **unregistered marks** used by the
+project's maintainers to identify this project. The words "Hush" (when
+used to refer to the device) and "Whisper" (when used to refer to the card
+format) are also project identifiers in this context — both are common
+English words and no exclusive right is claimed over them outside that
+context.
+
+The project does not currently have a backing legal entity. Until one is
+formed, "the maintainers" refers to the people listed as maintainers in
+the affected repository.
+
+Within those limits we ask, as a matter of community courtesy rather than a
+legal demand, that you:
+
+- Feel free to use these names to refer to OpenHush, to compatible
+  implementations, and in good-faith discussion, review, journalism,
+  comparison, and educational material.
+- Avoid using them in ways that could reasonably suggest official
+  endorsement of a fork, a derivative product, or a commercial offering
+  without first checking with the maintainers.
+
+If a formal trademark is ever registered, this section will be updated to
+reflect the actual scope of protection.
 
 ## Contact
 
-For governance questions or to contact the maintainers privately:
-
-`TODO: add contact`
+For governance questions or to contact the maintainers privately, write to
+**maintainers@open-hush.com**.

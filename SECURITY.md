@@ -48,4 +48,31 @@ Out of scope:
 
 ## Safe harbor
 
-We will not take legal action against researchers who follow this policy in good faith.
+If you make a good-faith effort to comply with this policy during your
+security research, we will consider your research to be **authorised**,
+and:
+
+- We will not initiate or recommend any legal action against you, nor
+  report you to law enforcement, for activities consistent with this
+  policy.
+- We consider activities conducted consistent with this policy to be
+  authorised conduct under the Computer Fraud and Abuse Act (CFAA), the
+  DMCA anti-circumvention provisions, and analogous laws in other
+  jurisdictions.
+- If a third party initiates legal action against you for activities that
+  were clearly conducted in compliance with this policy, we will make our
+  authorisation known.
+
+To stay within scope of this safe harbor, please:
+
+- Only interact with accounts, data, devices and infrastructure that
+  belong to you or that you have explicit permission to test.
+- Avoid privacy violations, destruction of data, and interruption or
+  degradation of our services. Stop and report as soon as you have a
+  proof of concept; do not pivot further.
+- Give us a reasonable amount of time to investigate and mitigate before
+  any public disclosure.
+
+This safe harbor does not apply to activities outside of what is described
+here, and does not override applicable law or any obligations to third
+parties.

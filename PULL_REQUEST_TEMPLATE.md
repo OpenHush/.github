@@ -1,37 +1,24 @@
-<!--
-Thanks for contributing to Hush! Please fill in the sections below.
-For very small changes (typo fix, single-line bugfix) it is OK to keep the body short.
--->
+### Summary
+<!-- What does this PR change and why? Keep it short. -->
 
-## Summary
+### Related issues
+<!-- e.g., Closes #123 -->
 
-What does this PR do? One short paragraph.
+### Type of change
+- [ ] Bug fix
+- [ ] New feature
+- [ ] Documentation
+- [ ] Refactor / cleanup
+- [ ] Build / CI
+- [ ] Content (Whispers)
+- [ ] Breaking change
 
-## Motivation
+### How was this tested?
+<!-- Hardware revision, firmware build, manual steps, automated tests… -->
 
-Why is this change needed? Link issues with `Closes #N`, `Fixes #N`, or `Refs #N`.
-
-## Changes
-
-- ...
-- ...
-
-## Cross-repo impact
-
-- [ ] This change touches `hush-protocol` (API schema)
-- [ ] This change requires a matching update in another repo (specify which)
-- [ ] None — this PR is self-contained
-
-If you ticked the first two, link the companion PR(s).
-
-## Testing
-
-How was this verified? Include commands run, manual steps, screenshots/screencasts where relevant.
-
-## Checklist
-
-- [ ] Code compiles / typechecks / lints cleanly
-- [ ] New behavior is covered by tests where reasonable
-- [ ] Docs updated (`README.md`, `PLAN.md`, `CLAUDE.md`) if behavior or commands changed
-- [ ] Conventional Commit title (`feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, ...)
-- [ ] No secrets committed
+### Checklist
+- [ ] I've read the [Contributing guide](../CONTRIBUTING.md).
+- [ ] My commits follow Conventional Commits and are signed off (`git commit -s`).
+- [ ] Docs are updated if behaviour changed.
+- [ ] No secrets or personal data in logs/screenshots.
+- [ ] For breaking changes: I've described the migration path above.

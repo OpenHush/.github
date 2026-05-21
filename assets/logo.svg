@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" role="img" aria-labelledby="title">
+  <title id="title">OpenHush</title>
+  <rect width="240" height="80" rx="14" fill="#FAF3E3"/>
+  <circle cx="36" cy="40" r="16" fill="none" stroke="#C2820D" stroke-width="2.5"/>
+  <circle cx="36" cy="40" r="4.5" fill="#C2820D"/>
+  <text x="62" y="50" font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="26" font-weight="600" fill="#C2820D" letter-spacing="0.5">OpenHush</text>
+</svg>
